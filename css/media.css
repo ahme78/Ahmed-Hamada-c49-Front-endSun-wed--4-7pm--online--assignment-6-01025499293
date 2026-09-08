@@ -1,0 +1,153 @@
+/* =========================================================
+   GameArena - Responsive / Media Queries
+   ========================================================= */
+
+/* ---------- Base font scaling (matches original breakpoints) ---------- */
+@media (max-width: 640px) {
+  html {
+    font-size: 14px;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 768px) {
+  html {
+    font-size: 15px;
+  }
+}
+
+@media (min-width: 769px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+/* ---------- Small screens (< 576px) ---------- */
+@media (max-width: 575.98px) {
+  .hero-title {
+    font-size: 2.25rem;
+  }
+
+  .hero-text {
+    font-size: 0.875rem;
+  }
+
+  .section-title {
+    font-size: 1.875rem;
+  }
+
+  .section-eyebrow::before,
+  .section-eyebrow::after {
+    width: 2rem;
+  }
+  .section-eyebrow::before {
+    left: -2.5rem;
+  }
+  .section-eyebrow::after {
+    right: -2.5rem;
+  }
+
+  .hero-image {
+    height: 16rem;
+  }
+
+  .hero-stat-card {
+    bottom: -1rem;
+    left: -1rem;
+    padding: 1rem;
+  }
+
+  html {
+    scroll-padding-top: 140px;
+  }
+
+  button,
+  a {
+    min-width: 44px;
+    min-height: 44px;
+  }
+}
+
+/* ---------- Small / tablet (>= 576px) ---------- */
+@media (min-width: 576px) {
+  .hero-stat-card {
+    bottom: -1.5rem;
+    left: -1.5rem;
+  }
+
+  .hero-image {
+    height: 20rem;
+  }
+}
+
+/* ---------- Medium (>= 768px) ---------- */
+@media (min-width: 768px) {
+  .hero-section {
+    background-attachment: fixed;
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+
+  .hero-image {
+    height: 24rem;
+  }
+
+  .section-title {
+    font-size: 3rem;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .hero-section {
+    background-attachment: scroll !important;
+  }
+
+  .section-padding {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+}
+
+/* ---------- Large (>= 992px) ---------- */
+@media (min-width: 992px) {
+  .hero-title {
+    font-size: 3.75rem;
+  }
+
+  .section-title {
+    font-size: 3rem;
+  }
+}
+
+/* ---------- Extra large (>= 1200px) ---------- */
+@media (min-width: 1200px) {
+  .hero-title {
+    font-size: 3.75rem;
+  }
+}
+
+/* ---------- Header mobile scroll padding ---------- */
+@media (max-width: 768px) {
+  html {
+    scroll-padding-top: 140px;
+  }
+}
+
+/* ---------- Sponsors glow shrink on small screens ---------- */
+@media (max-width: 768px) {
+  .sponsors-glow {
+    width: 100%;
+    height: 200px;
+  }
+
+  .fade-left,
+  .fade-right {
+    width: 3rem;
+  }
+}
+
+/* ---------- Team rotate text hidden clutter on very small screens ---------- */
+@media (max-width: 400px) {
+  .rotate-text {
+    font-size: 0.875rem;
+  }
+}
